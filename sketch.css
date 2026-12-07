@@ -1,0 +1,11 @@
+.sketch{margin:20px 0 28px;border:1px solid #999c90;background:#eeeee6;padding:clamp(10px,2vw,18px)}
+.sketch h4:first-child{margin-top:0}
+.sketch .hint,.sketch .status{font-size:.875rem;line-height:1.4}
+.sketch .tools,.sketch .actions,.sketch .inspector{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0}
+.sketch button,.sketch select,.sketch input{border:1px solid #999c90;border-radius:0;background:#f6f5ef;color:#22241e;font:inherit;font-size:14px;padding:6px 9px;min-height:36px;max-width:100%}
+.sketch input[type=text]{width:min(100%,24em);height:auto}
+.sketch button{cursor:pointer}.sketch button:hover:enabled{border-color:#22241e}.sketch button:disabled{opacity:.45;cursor:default}
+.sketch :focus-visible{outline:2px solid #ad3826;outline-offset:2px}
+.sketch .board{display:block;width:100%;height:auto;background-color:#fffef9;background-image:radial-gradient(#d1d1c8 1px,transparent 1px);background-size:14px 14px;border:1px solid #b9bab1}
+.sketch .item,.sketch .handle{touch-action:none;cursor:move}.sketch .handle{cursor:nwse-resize}
+.sketch .status{margin:.5em 0 0;color:#484a42}
