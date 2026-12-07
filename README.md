@@ -1,4 +1,4 @@
-# The Next Pass
+# Next Pass Design Community
 
 A free bilingual design systems class founded by Kenny Hopper for learners in El Paso, Ciudad Juárez and beyond. Read the [English course](index.html) or [curso en español](es.html). Both editions include the exercises and final project. No sign-in is needed to study.
 
@@ -34,11 +34,11 @@ Seek three to five senior practitioners. Four possible outreach leads appear bel
 
 **English invitation**
 
-Hi [first name], I grew up in El Paso and built The Next Pass so people on either side of the border can try design systems in English or Spanish. Would you spend about 30 minutes on [one lesson] and its exercise? I'd love to know where a beginner might get stuck, which example you would change, and what a successful project should demonstrate. I can send the lesson in either language. After I revise it, I'll share what changed and ask how you'd like to be credited. — Kenny
+Hi [first name], I grew up in El Paso and built Next Pass Design Community so people on either side of the border can try design systems in English or Spanish. Would you spend about 30 minutes on [one lesson] and its exercise? I'd love to know where a beginner might get stuck, which example you would change, and what a successful project should demonstrate. I can send the lesson in either language. After I revise it, I'll share what changed and ask how you'd like to be credited. — Kenny
 
 **Invitación en español**
 
-Hola, [nombre]. Crecí en El Paso y creé The Next Pass para que quienes viven a ambos lados de la frontera puedan aprender sobre sistemas de diseño en español o en inglés. ¿Tendrías unos 30 minutos para revisar [una lección] y probar el ejercicio? Me ayudaría saber qué instrucción podría confundir a alguien que empieza, qué ejemplo cambiarías y qué debería demostrar el proyecto. Después te compartiré los cambios y te preguntaré cómo prefieres aparecer en los créditos. — Kenny
+Hola, [nombre]. Crecí en El Paso y creé Next Pass Design Community para que quienes viven a ambos lados de la frontera puedan aprender sobre sistemas de diseño en español o en inglés. ¿Tendrías unos 30 minutos para revisar [una lección] y probar el ejercicio? Me ayudaría saber qué instrucción podría confundir a alguien que empieza, qué ejemplo cambiarías y qué debería demostrar el proyecto. Después te compartiré los cambios y te preguntaré cómo prefieres aparecer en los créditos. — Kenny
 
 Record the invited person's response, assigned lesson and agreed review date privately. Ask for one specific change and one example worth keeping. Apply or discuss each suggestion. Send the revised lesson back. Only after the reviewer confirms their preferred display name, link and wording, add a dated credit beside the reviewed lesson in both languages. Anonymous review is welcome.
 
@@ -48,11 +48,11 @@ Prospective host: [Fab Lab El Paso](https://fablabelpaso.org/contact-2/). Public
 
 **Partner invitation**
 
-Hello Fab Lab El Paso team, I'm Kenny Hopper, a designer who grew up in El Paso. I built a free English–Spanish design systems class, The Next Pass. Would you be open to exploring two one-hour office hours for six to eight local beginners? I'd provide the exercises, facilitate both sessions with agreed language support, and help each learner share one reusable component. I'd love your input on where to meet, how to reach learners on both sides of the border, and what would make the pilot worth hosting. Could we arrange a short conversation?
+Hello Fab Lab El Paso team, I'm Kenny Hopper, a designer who grew up in El Paso. I built a free English–Spanish design systems class, Next Pass Design Community. Would you be open to exploring two one-hour office hours for six to eight local beginners? I'd provide the exercises, facilitate both sessions with agreed language support, and help each learner share one reusable component. I'd love your input on where to meet, how to reach learners on both sides of the border, and what would make the pilot worth hosting. Could we arrange a short conversation?
 
 **Invitación a la organización**
 
-Hola, equipo de Fab Lab El Paso. Soy Kenny Hopper, diseñador originario de El Paso. Creé The Next Pass, un curso gratuito de sistemas de diseño en inglés y español. ¿Les interesaría explorar dos sesiones de una hora para un grupo de seis a ocho principiantes de la región? Yo prepararía los ejercicios y facilitaría las sesiones con el apoyo lingüístico que acordemos. La meta es que cada participante pueda compartir un componente reutilizable. ¿Podríamos conversar sobre el formato, la convocatoria y lo que les gustaría lograr?
+Hola, equipo de Fab Lab El Paso. Soy Kenny Hopper, diseñador originario de El Paso. Creé Next Pass Design Community, un curso gratuito de sistemas de diseño en inglés y español. ¿Les interesaría explorar dos sesiones de una hora para un grupo de seis a ocho principiantes de la región? Yo prepararía los ejercicios y facilitaría las sesiones con el apoyo lingüístico que acordemos. La meta es que cada participante pueda compartir un componente reutilizable. ¿Podríamos conversar sobre el formato, la convocatoria y lo que les gustaría lograr?
 
 | Proposed session | Agenda | Learner takeaway |
 | --- | --- | --- |

@@ -9,3 +9,24 @@
 .sketch .board{display:block;width:100%;height:auto;background-color:#fffef9;background-image:radial-gradient(#d1d1c8 1px,transparent 1px);background-size:14px 14px;border:1px solid #b9bab1}
 .sketch .item,.sketch .handle{touch-action:none;cursor:move}.sketch .handle{cursor:nwse-resize}
 .sketch .status{margin:.5em 0 0;color:#484a42}
+
+.sketch select{
+  appearance:none;
+  padding-inline:10px 36px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2322241e' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 12px center;
+}
+@media(forced-colors:active){.sketch select{appearance:auto;background-image:none}}
+.hero h1{font-size:clamp(48px,7.25vw,115px);line-height:.96}
+.founder-links{display:flex;flex-wrap:wrap;gap:1.25em}
+.contact-form{display:grid;gap:8px;width:100%;max-width:55ch}
+.contact-form label{font-weight:500}
+.contact-form input:not([type=hidden]),.contact-form textarea{
+  box-sizing:border-box;width:100%;padding:10px;border:1px solid #999c90;
+  background:#fffef9;color:inherit;font:inherit;border-radius:0;
+}
+.contact-form textarea{resize:vertical}
+.contact-form button{justify-self:start;padding:9px 16px;background:#22241e;color:#f6f5ef;border:0;font:inherit;cursor:pointer}
+.contact-form :focus-visible{outline:2px solid #ad3826;outline-offset:2px}
+.contact-form a{text-decoration:underline}
