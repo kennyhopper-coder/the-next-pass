@@ -20,13 +20,51 @@
 @media(forced-colors:active){.sketch select{appearance:auto;background-image:none}}
 .hero h1{font-size:clamp(48px,7.25vw,115px);line-height:.96}
 .founder-links{display:flex;flex-wrap:wrap;gap:1.25em}
-.contact-form{display:grid;gap:8px;width:100%;max-width:55ch}
-.contact-form label{font-weight:500}
-.contact-form input:not([type=hidden]),.contact-form textarea{
-  box-sizing:border-box;width:100%;padding:10px;border:1px solid #999c90;
-  background:#fffef9;color:inherit;font:inherit;border-radius:0;
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  max-width: 55ch;
+  min-width: 0;
 }
-.contact-form textarea{resize:vertical}
-.contact-form button{justify-self:start;padding:9px 16px;background:#22241e;color:#f6f5ef;border:0;font:inherit;cursor:pointer}
-.contact-form :focus-visible{outline:2px solid #ad3826;outline-offset:2px}
-.contact-form a{text-decoration:underline}
+.contact-field label {
+  display: block;
+  margin-bottom: 7px;
+  font: 14px/1.4 "IBM Plex Mono", ui-monospace, monospace;
+}
+.contact-field input, .contact-field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #999c90;
+  border-radius: 0;
+  background: #fffef9;
+  color: inherit;
+  font: inherit;
+}
+.contact-field textarea { resize: vertical; min-height: 7rem; }
+.contact-form button {
+  appearance: none;
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: #22241e;
+  font: 14px/1.4 "IBM Plex Mono", ui-monospace, monospace;
+  cursor: pointer;
+}
+.contact-form button:hover:enabled, .contact-form button:active:enabled {
+  border-color: #22241e;
+  background: #22241e;
+  color: #f6f5ef;
+}
+.contact-form button:disabled { opacity: .6; cursor: progress; }
+.contact-form :focus-visible { outline: 2px solid #ad3826; outline-offset: 3px; }
+.contact-form .note { margin: 0; }
+.contact-form [role="status"]:empty { display: none; }
+.contact-form a { text-decoration: underline; text-underline-offset: .2em; }
