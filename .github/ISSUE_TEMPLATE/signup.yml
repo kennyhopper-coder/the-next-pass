@@ -1,0 +1,29 @@
+name: Course signup / Inscripción
+description: Record an optional signup / Registra tu inscripción si lo deseas.
+title: "[Signup] Inscripción"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue, your GitHub username, and your answers are public. Skip the form to study freely. Share only a broad region and leave out emails, street addresses, and private details.
+
+        Esta publicación, tu nombre de usuario de GitHub y tus respuestas son públicos. Puedes estudiar sin llenar el formulario. Comparte solo una región amplia y omite tu correo, domicilio y datos privados.
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region / Región
+      options:
+        - Prefer not to say / Prefiero no decirlo
+        - El Paso region / Región de El Paso
+        - Ciudad Juárez region / Región de Ciudad Juárez
+        - Other US–Mexico border region / Otra región fronteriza de México y EE. UU.
+        - Elsewhere in Mexico / Otra parte de México
+        - Elsewhere in the US / Otra parte de EE. UU.
+        - Elsewhere in the world / Otra parte del mundo
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Signup / Inscripción
+      options:
+        - label: Count my signup / Cuenta mi inscripción
+          required: true

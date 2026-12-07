@@ -1,0 +1,28 @@
+name: Course completion / Curso terminado
+description: Record your project outcome / Registra el resultado de tu proyecto.
+title: "[Completion] Curso terminado"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public, optional, self-reported record. Your GitHub username and answers will be visible. Leave out private information. You can submit without a prior signup.
+
+        Este registro es público, voluntario y se basa en tu propia evaluación. Tu nombre de usuario de GitHub y tus respuestas serán visibles. Omite los datos privados. Puedes enviarlo aunque no hayas registrado tu inscripción.
+  - type: checkboxes
+    id: completion
+    attributes:
+      label: Completion / Finalización
+      options:
+        - label: I finished the lessons and the final project / Terminé las lecciones y el proyecto final
+          required: true
+  - type: checkboxes
+    id: shared
+    attributes:
+      label: Project sharing / Difusión del proyecto
+      options:
+        - label: I shared my completed project with someone else / Compartí mi proyecto terminado con otra persona
+  - type: input
+    id: project
+    attributes:
+      label: Optional public project link / Enlace público opcional al proyecto
+      description: Only share work you have permission to publish. / Comparte solo trabajo que tengas permiso de publicar.

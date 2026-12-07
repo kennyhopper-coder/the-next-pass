@@ -1,0 +1,27 @@
+name: Volunteer as a reviewer / Colabora en la revisión
+description: Express interest in a senior design review / Participa en la revisión del curso.
+title: "[Reviewer] Revisión del curso"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please use your GitHub handle for contact. We are seeking 3–5 senior practitioners for one focused review each. The organizer will confirm a lesson and scope here. Public credit is optional and agreed separately after review.
+
+        Esta publicación es pública. Usaremos tu nombre de usuario para contactarte. Buscamos de tres a cinco profesionales con experiencia para una revisión puntual por persona. Aquí acordaremos la lección y el alcance. Al terminar, podrás decidir si quieres aparecer en los créditos.
+  - type: textarea
+    id: focus
+    attributes:
+      label: Review focus and experience / Experiencia y tema de revisión
+      description: Choose a lesson or share an area such as accessibility, systems adoption or Spanish terminology. / Elige una lección o un tema como accesibilidad, adopción o terminología en español.
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Review language / Idioma de revisión
+      options:
+        - English
+        - Español
+        - Both / Ambos
+    validations:
+      required: true

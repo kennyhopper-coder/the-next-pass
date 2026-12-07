@@ -1,0 +1,23 @@
+name: Office hours partner / Organización colaboradora
+description: Discuss hosting an El Paso pilot / Propón una colaboración en El Paso.
+title: "[Partner] Sesiones de consulta"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this public issue to propose a conversation. Dates and partnerships are confirmed separately. Please omit personal contact details.
+        
+        Usa esta publicación pública para iniciar una conversación. Las fechas y colaboraciones se confirman por separado. Omite tus datos personales de contacto.
+  - type: input
+    id: org
+    attributes:
+      label: Organization / Organización
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What could we host together? / ¿Qué podríamos organizar en conjunto?
+      description: Tell us about your learners, available space or online format, and language preferences. / Cuéntanos sobre el grupo, el espacio o formato virtual y los idiomas que prefieren.
+    validations:
+      required: true
